@@ -39,3 +39,9 @@ To fulfill this mandate, you must immediately read and adopt the **Multi-Agent O
 2. **Consult `/build-plans-architecture/`** to analyze the active Build Cycle.
 3. **Initialize [`/plan.md`](./plan.md)** to establish your current progress state and testing goals.
 4. **Proceed incrementally**, respecting the handoff boundaries between specialized agents.
+
+## Mandatory Quality Infrastructure
+- **Mandatory Quality Audit:** All planned build cycles, refactoring tasks, or architectural changes MUST begin by invoking the centralized quality infrastructure.
+- **Workflow:** Use the local tools found in .claude/ or .codex/ (agents and skills) for every planned build cycle, adhering to the established quality standards.
+
+- **Mandatory Security Audit:** All generated code MUST pass a post-quantum security review using the `quantum-safe-security-reviewer` agent.
